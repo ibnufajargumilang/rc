@@ -1,0 +1,12 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /rc/
+
+    # Arahkan semua request yang BUKAN file atau direktori ke index.php
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ public/index.php?page=$1 [L,QSA]
+</IfModule>
+
+# Mencegah akses langsung ke folder backend dan pages
+RewriteRule ^(backend|pages)/ - [F,L]

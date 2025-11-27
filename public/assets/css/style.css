@@ -1,0 +1,33 @@
+#sidebar,
+#main-content {
+    transition: all 0.3s ease-in-out;
+}
+
+@media (min-width: 1024px) {
+
+    #sidebar {
+        transform: translateX(0);
+    }
+
+    #main-content {
+        margin-left: 16rem;
+    }
+
+    #sidebar.sidebar-hidden {
+        transform: translateX(-100%);
+    }
+
+    #main-content.main-content-full {
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 1023px) {
+    #sidebar {
+        transform: translateX(-100%);
+    }
+
+    #sidebar.sidebar-mobile-open {
+        transform: translateX(0);
+    }
+}

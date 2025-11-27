@@ -1,0 +1,66 @@
+Perhatikan dan Pahami struktur folder pada sistem rekon dibawah ini :
+rc/
+├── .htaccess
+├── backend/
+│   ├── analisis_pajak_logic.php
+│   ├── analisis_skpd_logic.php
+│   ├── anggaran_logic.php
+│   ├── api_logic.php
+│   ├── auth_logic.php
+│   ├── config.php
+│   ├── data_bphtb_logic.php
+│   ├── data_pbb_logic.php
+│   ├── data_pjdl_logic.php
+│   ├── functions.php
+│   ├── impor_logic.php
+│   ├── lra_logic.php
+│   ├── pivot_logic.php
+│   ├── rekening_logic.php
+│   ├── rekon_logic.php
+│   └── skpd_logic.php
+├── pages/
+│   ├── analisis_pajak.php
+│   ├── analisis_skpd.php
+│   ├── anggaran.php
+│   ├── dashboard.php
+│   ├── data_bphtb.php
+│   ├── data_pbb.php
+│   ├── data_pjdl.php
+│   ├── data_retribusi.php
+│   ├── layout.php
+│   ├── login.php
+│   ├── lra.php
+│   ├── pivot_detail.php
+│   ├── pivot.php
+│   ├── rekening.php
+│   ├── rekonsiliasi.php
+│   └── skpd.php
+├── public/
+│   ├── assets/
+│   │   ├── css/
+│   │   │   └── style.css
+│   │   └── js/
+│   │       ├── helpers.js
+│   │       ├── layout.js
+│   │       └──pages
+│   │           ├── analisis_pajak.js
+│   │           ├── analisis_skpd.js
+│   │           ├── anggaran.js
+│   │           ├── dashboard.js
+│   │           ├── data_bphtb.js
+│   │           ├── data_pbb.js
+│   │           ├── data_pjdl.js
+│   │           ├── login.js
+│   │           ├── lra.js
+│   │           ├── pivot_detail.js
+│   │           ├── pivot.js
+│   │           ├── rekening.js
+│   │           ├── rekonsiliasi.js
+│   │           └── skpd.js
+│   ├── api.php
+│   ├── auth.php
+│   ├── captcha_generator.php
+│   ├── index.php
+│   └── set_year.php
+└── vendor/
+    └── (berisi library dari Composer, seperti PhpSpreadsheet)
